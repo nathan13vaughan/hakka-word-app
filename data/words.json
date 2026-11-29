@@ -1903,5 +1903,21 @@
       "english": "Stir-fried bitter melon with pickled mustard greens tastes really good."
     },
     "note": "Hakka cooking often pairs bitter melon with salty ingredients like fermented black beans or pickled mustard greens to balance the bitterness. It's also a popular choice for soups in the hot summer months."
+  },
+  {
+    "date": "2026-11-29",
+    "generatedAt": "2026-11-29T01:49:52.703Z",
+    "hanzi": "麼个",
+    "romanization": "mak-kai",
+    "pronunciation": "mahk-kai (like 'mock' + 'kai')",
+    "pos": "pronoun / question word",
+    "meaning": "what; which (used to ask about things)",
+    "mandarin": "什麼 (shén me)",
+    "example": {
+      "hakka": "你愛食麼个?",
+      "romanization": "Ngì oi sṳ̍t mak-kai?",
+      "english": "What do you want to eat?"
+    },
+    "note": "麼个 is the all-purpose Hakka 'what' and is also used before nouns, as in 麼个人 (who) or 麼个時候 (when). It's one of the most distinctive words separating Hakka from Mandarin and Minnan."
   }
 ]
