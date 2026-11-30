@@ -1919,5 +1919,21 @@
       "english": "What do you want to eat?"
     },
     "note": "麼个 is the all-purpose Hakka 'what' and is also used before nouns, as in 麼个人 (who) or 麼个時候 (when). It's one of the most distinctive words separating Hakka from Mandarin and Minnan."
+  },
+  {
+    "date": "2026-11-30",
+    "generatedAt": "2026-11-30T02:24:26.493Z",
+    "hanzi": "日頭",
+    "romanization": "ngit-theû",
+    "pronunciation": "ngit teh-oo (the 'ng' as in 'sing', 'ngit' ending in a short, abrupt 't')",
+    "pos": "noun",
+    "meaning": "sun; sunshine",
+    "mandarin": "太陽 (tàiyáng)",
+    "example": {
+      "hakka": "今晡日日頭當大。",
+      "romanization": "Kîn-pû-ngit ngit-theû tông thai.",
+      "english": "The sun is very strong today."
+    },
+    "note": "日頭 literally means 'day-head' and is the everyday Hakka word for the sun, and the same word is also used for 'sunshine' or 'daylight'. In Hakka, 日 is read ngit rather than the Mandarin rì, which shows how older Chinese sounds are preserved in the dialect."
   }
 ]
