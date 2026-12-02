@@ -1951,5 +1951,21 @@
       "english": "Mom is cooking rice in the kitchen."
     },
     "note": "Literally 'below the stove', since the stove (灶) was the heart of the traditional Hakka home. Hakka families traditionally honor the Kitchen God (灶君) there."
+  },
+  {
+    "date": "2026-12-03",
+    "generatedAt": "2026-12-02T16:33:49.443Z",
+    "hanzi": "對毋住",
+    "romanization": "tui-m̀-chhu",
+    "pronunciation": "twee-m-choo (the 'm' is a short hummed sound)",
+    "pos": "phrase (apology)",
+    "meaning": "I'm sorry; excuse me; pardon me",
+    "mandarin": "對不起 (duì bu qǐ)",
+    "example": {
+      "hakka": "對毋住，我來晏忒。",
+      "romanization": "Tui-m̀-chhu, ngài lòi ang-thet.",
+      "english": "I'm sorry, I came late."
+    },
+    "note": "Literally 'cannot face (someone)', it mirrors the Mandarin 對不起 in structure but uses Hakka 毋 (m̀) for negation. It works for both apologizing and politely getting someone's attention."
   }
 ]
