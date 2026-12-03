@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T16:33:49.443Z",
-  "hanzi": "對毋住",
-  "romanization": "tui-m̀-chhu",
-  "pronunciation": "twee-m-choo (the 'm' is a short hummed sound)",
-  "pos": "phrase (apology)",
-  "meaning": "I'm sorry; excuse me; pardon me",
-  "mandarin": "對不起 (duì bu qǐ)",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T20:50:30.832Z",
+  "hanzi": "心適",
+  "romanization": "sim-sit",
+  "pronunciation": "sim-sit (sim like 'seem' with short i; sit like 'sit')",
+  "pos": "adjective",
+  "meaning": "happy, content, feeling at ease or pleased",
+  "mandarin": "開心 (kāixīn)",
   "example": {
-    "hakka": "對毋住，我來晏忒。",
-    "romanization": "Tui-m̀-chhu, ngài lòi ang-thet.",
-    "english": "I'm sorry, I came late."
+    "hakka": "今晡日看到你，我當心適。",
+    "romanization": "Kîm-pû-ngit kon-to ngì, ngòi dông sim-sit.",
+    "english": "I'm really happy to see you today."
   },
-  "note": "Literally 'cannot face (someone)', it mirrors the Mandarin 對不起 in structure but uses Hakka 毋 (m̀) for negation. It works for both apologizing and politely getting someone's attention."
+  "note": "心適 is a warm, everyday way to say you feel happy or comfortable, and it is often used for a content, relaxed kind of happiness. It is a common word in Sixian Hakka, though the exact tones and usage can differ slightly between speakers."
 }
