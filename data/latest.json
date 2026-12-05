@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-03T20:50:30.832Z",
-  "hanzi": "心適",
-  "romanization": "sim-sit",
-  "pronunciation": "sim-sit (sim like 'seem' with short i; sit like 'sit')",
-  "pos": "adjective",
-  "meaning": "happy, content, feeling at ease or pleased",
-  "mandarin": "開心 (kāixīn)",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:44:47.278Z",
+  "hanzi": "裙仔",
+  "romanization": "khiùn-é",
+  "pronunciation": "kyoon-eh (like 'kyoon' with a falling tone, then a short 'eh')",
+  "pos": "noun",
+  "meaning": "skirt",
+  "mandarin": "裙子 (qúnzi)",
   "example": {
-    "hakka": "今晡日看到你，我當心適。",
-    "romanization": "Kîm-pû-ngit kon-to ngì, ngòi dông sim-sit.",
-    "english": "I'm really happy to see you today."
+    "hakka": "這領裙仔當靚。",
+    "romanization": "Ngia-lâng khiùn-é tông-chiang.",
+    "english": "This skirt is very pretty."
   },
-  "note": "心適 is a warm, everyday way to say you feel happy or comfortable, and it is often used for a content, relaxed kind of happiness. It is a common word in Sixian Hakka, though the exact tones and usage can differ slightly between speakers."
+  "note": "The suffix 仔 (é) is a very common Hakka noun ending, similar to Mandarin's 子, and turns many words into everyday nouns. Note that clothing items often take the measure word 領 (liâng) or 件 (khien) depending on the garment."
 }
