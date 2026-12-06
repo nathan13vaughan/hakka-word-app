@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T02:44:47.278Z",
-  "hanzi": "裙仔",
-  "romanization": "khiùn-é",
-  "pronunciation": "kyoon-eh (like 'kyoon' with a falling tone, then a short 'eh')",
-  "pos": "noun",
-  "meaning": "skirt",
-  "mandarin": "裙子 (qúnzi)",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T02:01:16.653Z",
+  "hanzi": "請問",
+  "romanization": "qiáng-mun",
+  "pronunciation": "chyang-moon (chyang rising; 'ch' as in 'cheese')",
+  "pos": "verb phrase / polite expression",
+  "meaning": "excuse me; may I ask",
+  "mandarin": "請問 (qǐngwèn)",
   "example": {
-    "hakka": "這領裙仔當靚。",
-    "romanization": "Ngia-lâng khiùn-é tông-chiang.",
-    "english": "This skirt is very pretty."
+    "hakka": "請問車站在哪位?",
+    "romanization": "Qiáng-mun cha-chham chhai nai-vi?",
+    "english": "Excuse me, where is the train station?"
   },
-  "note": "The suffix 仔 (é) is a very common Hakka noun ending, similar to Mandarin's 子, and turns many words into everyday nouns. Note that clothing items often take the measure word 領 (liâng) or 件 (khien) depending on the garment."
+  "note": "Use 請問 before asking a stranger a question to sound polite and respectful. In Sixian, 請 is read with an initial 'q' (ch/ts-like) sound and a rising tone."
 }
