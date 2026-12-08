@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T02:13:29.620Z",
-  "hanzi": "鞋仔",
-  "romanization": "hâi-é",
-  "pronunciation": "hai-eh (hai with a rising-falling tone, eh as in 'let')",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:58:41.928Z",
+  "hanzi": "湯匙",
+  "romanization": "thông-sṳ̀",
+  "pronunciation": "TONG-suh (first syllable with a level tone, like 'tong' in 'tongue' but with an open 'o')",
   "pos": "noun",
-  "meaning": "shoe; shoes",
-  "mandarin": "鞋子 (xiézi)",
+  "meaning": "spoon (for soup or eating)",
+  "mandarin": "湯匙 (tāngchí)",
   "example": {
-    "hakka": "這雙鞋仔好靚。",
-    "romanization": "Ngaiˇ sûng hâi-é hó-chiang.",
-    "english": "This pair of shoes is very pretty."
+    "hakka": "請你拿一隻湯匙分我。",
+    "romanization": "Chhiáng ngì nà yit chak thông-sṳ̀ pûn ngài.",
+    "english": "Please hand me a spoon."
   },
-  "note": "The suffix 仔 (é) is a very common Hakka noun ending, much like 子 in Mandarin. The classifier for shoes is 雙 (sûng), meaning a pair."
+  "note": "Many Hakka speakers also say 匙仔 (sṳ̀-é) for a small spoon. Chopsticks (筷仔) and a spoon are the standard pairing at a Hakka table, where soups and braised dishes are served in generous amounts."
 }
