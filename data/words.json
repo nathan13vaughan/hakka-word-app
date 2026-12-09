@@ -2047,5 +2047,21 @@
       "english": "Please hand me a spoon."
     },
     "note": "Many Hakka speakers also say 匙仔 (sṳ̀-é) for a small spoon. Chopsticks (筷仔) and a spoon are the standard pairing at a Hakka table, where soups and braised dishes are served in generous amounts."
+  },
+  {
+    "date": "2026-12-09",
+    "generatedAt": "2026-12-09T05:17:20.216Z",
+    "hanzi": "鳥仔",
+    "romanization": "tiâu-é",
+    "pronunciation": "tee-ow eh",
+    "pos": "noun",
+    "meaning": "bird",
+    "mandarin": "鳥 (niǎo)",
+    "example": {
+      "hakka": "樹仔頂有一隻鳥仔在唱歌。",
+      "romanization": "Su-é táng yû yit chak tiâu-é tshai chhong-ko.",
+      "english": "There is a bird singing on top of the tree."
+    },
+    "note": "The suffix 仔 (é) is very common in Hakka nouns, making words sound diminutive or colloquial. The measure word for birds is 隻 (chak)."
   }
 ]
