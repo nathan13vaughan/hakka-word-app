@@ -2063,5 +2063,21 @@
       "english": "There is a bird singing on top of the tree."
     },
     "note": "The suffix 仔 (é) is very common in Hakka nouns, making words sound diminutive or colloquial. The measure word for birds is 隻 (chak)."
+  },
+  {
+    "date": "2026-12-10",
+    "generatedAt": "2026-12-10T09:10:39.407Z",
+    "hanzi": "麼人",
+    "romanization": "má-ngin",
+    "pronunciation": "mah-ngin (the 'ng' as in 'singer')",
+    "pos": "pronoun (interrogative)",
+    "meaning": "who; whom",
+    "mandarin": "誰 (shéi)",
+    "example": {
+      "hakka": "你係麼人?",
+      "romanization": "Ngì he̍t má-ngin?",
+      "english": "Who are you?"
+    },
+    "note": "Sixian Hakka uses 麼人 for 'who', built from the same 麼 element as 麼个 (what). You can also hear it in phrases like 麼人个 (whose)."
   }
 ]
