@@ -2079,5 +2079,21 @@
       "english": "Who are you?"
     },
     "note": "Sixian Hakka uses 麼人 for 'who', built from the same 麼 element as 麼个 (what). You can also hear it in phrases like 麼人个 (whose)."
+  },
+  {
+    "date": "2026-12-11",
+    "generatedAt": "2026-12-11T10:45:38.105Z",
+    "hanzi": "電單車",
+    "romanization": "tien-tan-chhâ",
+    "pronunciation": "tyen-tahn-chah",
+    "pos": "noun",
+    "meaning": "motorcycle or scooter",
+    "mandarin": "機車 (jīchē)",
+    "example": {
+      "hakka": "阿哥騎電單車去做工。",
+      "romanization": "A-ko khî tien-tan-chhâ hi cho-kûng.",
+      "english": "My older brother rides a motorcycle to work."
+    },
+    "note": "In Taiwan, scooters are the most common way to get around, and Hakka speakers often just say 電單車 where Mandarin says 機車. The verb 騎 (khî) is used for riding it, as with a bicycle or a horse."
   }
 ]
