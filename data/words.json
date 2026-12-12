@@ -2095,5 +2095,21 @@
       "english": "My older brother rides a motorcycle to work."
     },
     "note": "In Taiwan, scooters are the most common way to get around, and Hakka speakers often just say 電單車 where Mandarin says 機車. The verb 騎 (khî) is used for riding it, as with a bicycle or a horse."
+  },
+  {
+    "date": "2026-12-12",
+    "generatedAt": "2026-12-12T10:52:21.488Z",
+    "hanzi": "幾多錢",
+    "romanization": "gí-do qiên",
+    "pronunciation": "gee-doh chyen",
+    "pos": "phrase (question)",
+    "meaning": "how much (does it cost)?",
+    "mandarin": "多少錢 (duō shǎo qián)",
+    "example": {
+      "hakka": "這隻幾多錢?",
+      "romanization": "Ngaiˇ zag gí-do qiên?",
+      "english": "How much is this one?"
+    },
+    "note": "Use 幾多 (gí-do) before any noun to ask 'how many/how much', e.g. 幾多人 'how many people'. Hakka 錢 (qiên) is also the word for money in general."
   }
 ]
