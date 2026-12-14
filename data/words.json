@@ -2111,5 +2111,21 @@
       "english": "How much is this one?"
     },
     "note": "Use 幾多 (gí-do) before any noun to ask 'how many/how much', e.g. 幾多人 'how many people'. Hakka 錢 (qiên) is also the word for money in general."
+  },
+  {
+    "date": "2026-12-14",
+    "generatedAt": "2026-12-14T09:18:50.522Z",
+    "hanzi": "四角",
+    "romanization": "si-kok",
+    "pronunciation": "see-kok (with a short, clipped 'k' at the end)",
+    "pos": "noun",
+    "meaning": "square (shape)",
+    "mandarin": "四方形 (sì fāng xíng)",
+    "example": {
+      "hakka": "這隻桌係四角个。",
+      "romanization": "Ngaiˇ tî-chak chok he si-kok ke.",
+      "english": "This table is square."
+    },
+    "note": "Literally \"four corners\", 四角 is the everyday way to describe a square or boxy shape in Hakka. It contrasts naturally with 圓 (ngièn, round), which you already know."
   }
 ]
