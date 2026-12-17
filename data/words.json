@@ -2143,5 +2143,21 @@
       "english": "He/she is my elementary school classmate."
     },
     "note": "In Hakka, 同學 is also used to address or refer to friends you grew up studying with, and old-classmate reunions (同學會) are a big social tradition. It is a different word from 同事 (colleague) and 朋友 (friend)."
+  },
+  {
+    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T01:41:09.874Z",
+    "hanzi": "失禮",
+    "romanization": "sṳt-li",
+    "pronunciation": "sit-lee",
+    "pos": "verb / interjection",
+    "meaning": "excuse me; pardon me; to be rude or impolite",
+    "mandarin": "失禮 (shī lǐ)",
+    "example": {
+      "hakka": "失禮,借問一下。",
+      "romanization": "Sṳt-li, tsia-mun yit-ha.",
+      "english": "Excuse me, may I ask something?"
+    },
+    "note": "Use 失禮 to get someone's attention politely, to apologize for a minor social slip, or to excuse yourself. It is a little more formal than 對毋住, which you already know."
   }
 ]
