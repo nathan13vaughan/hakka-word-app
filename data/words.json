@@ -2191,5 +2191,21 @@
       "english": "There are a great many people at this market."
     },
     "note": "In Sixian Hakka, 當 is a common intensifier meaning 'very', placed before an adjective, so 當多 is the everyday way to say 'a lot'. It works for counting and money talk too, for example 當多錢 for 'a lot of money'."
+  },
+  {
+    "date": "2026-12-21",
+    "generatedAt": "2026-12-21T00:07:53.758Z",
+    "hanzi": "哎呀",
+    "romanization": "ai-ya",
+    "pronunciation": "eye-yah",
+    "pos": "interjection",
+    "meaning": "Oh! / Ouch! / Oh no! — an exclamation of surprise, pain, or dismay",
+    "mandarin": "哎呀 (āiyā)",
+    "example": {
+      "hakka": "哎呀,我毋記得帶錢!",
+      "romanization": "Ai-ya, ngài m̀ ki-ded dai chhièn!",
+      "english": "Oh no, I forgot to bring money!"
+    },
+    "note": "This is a very common spontaneous reaction in everyday Hakka speech, used for mild surprise, pain, or regret. Tone and intonation change the feeling, from a sharp cry of pain to a long, sighing complaint."
   }
 ]
