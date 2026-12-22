@@ -2207,5 +2207,21 @@
       "english": "Oh no, I forgot to bring money!"
     },
     "note": "This is a very common spontaneous reaction in everyday Hakka speech, used for mild surprise, pain, or regret. Tone and intonation change the feeling, from a sharp cry of pain to a long, sighing complaint."
+  },
+  {
+    "date": "2026-12-22",
+    "generatedAt": "2026-12-22T02:31:30.812Z",
+    "hanzi": "鑊仔",
+    "romanization": "vo̍k-é",
+    "pronunciation": "VOK-eh (\"vok\" is high and short, cut off at the k; \"eh\" falls in pitch)",
+    "pos": "noun",
+    "meaning": "wok; cooking pan",
+    "mandarin": "鍋子 (guōzi)",
+    "example": {
+      "hakka": "阿姆用鑊仔炒菜。",
+      "romanization": "Â-mê yung vo̍k-é cháu chhoi.",
+      "english": "Mom stir-fries vegetables in the wok."
+    },
+    "note": "Hakka keeps the old Chinese word 鑊 for a cooking pot, where Mandarin usually says 鍋. It is related to Cantonese \"wok\", the source of the English word."
   }
 ]
