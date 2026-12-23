@@ -2223,5 +2223,21 @@
       "english": "Mom stir-fries vegetables in the wok."
     },
     "note": "Hakka keeps the old Chinese word 鑊 for a cooking pot, where Mandarin usually says 鍋. It is related to Cantonese \"wok\", the source of the English word."
+  },
+  {
+    "date": "2026-12-23",
+    "generatedAt": "2026-12-23T00:58:39.146Z",
+    "hanzi": "凳仔",
+    "romanization": "ten-é",
+    "pronunciation": "den-eh (say \"den\" high and level, unaspirated, then \"eh\" falling from mid to low)",
+    "pos": "noun",
+    "meaning": "stool; small bench",
+    "mandarin": "凳子 (dèngzi)",
+    "example": {
+      "hakka": "請坐這張凳仔。",
+      "romanization": "Chhiáng chhô liá chông ten-é.",
+      "english": "Please sit on this stool."
+    },
+    "note": "The suffix 仔 (é) is a hallmark of Sixian Hakka, attached to many everyday objects much like Mandarin 子. You can hear it in words you already know, such as 筷仔 and 鞋仔."
   }
 ]
