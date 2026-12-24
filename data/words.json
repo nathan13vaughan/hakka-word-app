@@ -2239,5 +2239,21 @@
       "english": "Please sit on this stool."
     },
     "note": "The suffix 仔 (é) is a hallmark of Sixian Hakka, attached to many everyday objects much like Mandarin 子. You can hear it in words you already know, such as 筷仔 and 鞋仔."
+  },
+  {
+    "date": "2026-12-24",
+    "generatedAt": "2026-12-24T01:06:23.099Z",
+    "hanzi": "愁",
+    "romanization": "sèu",
+    "pronunciation": "SEH-oo, blended into one syllable, with a low, flat tone",
+    "pos": "verb",
+    "meaning": "to worry; to feel anxious",
+    "mandarin": "擔心 (dānxīn)",
+    "example": {
+      "hakka": "你毋使愁，慢慢來。",
+      "romanization": "Ngì m̀-sṳ́ sèu, man-man lòi.",
+      "english": "You don't need to worry; take it slowly."
+    },
+    "note": "毋使愁 (m̀-sṳ́ sèu, \"no need to worry\") is a warm way to reassure someone. It follows the same pattern as 毋使驚 (\"don't be afraid\"), which you already know."
   }
 ]

@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T00:58:39.146Z",
-  "hanzi": "凳仔",
-  "romanization": "ten-é",
-  "pronunciation": "den-eh (say \"den\" high and level, unaspirated, then \"eh\" falling from mid to low)",
-  "pos": "noun",
-  "meaning": "stool; small bench",
-  "mandarin": "凳子 (dèngzi)",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T01:06:23.099Z",
+  "hanzi": "愁",
+  "romanization": "sèu",
+  "pronunciation": "SEH-oo, blended into one syllable, with a low, flat tone",
+  "pos": "verb",
+  "meaning": "to worry; to feel anxious",
+  "mandarin": "擔心 (dānxīn)",
   "example": {
-    "hakka": "請坐這張凳仔。",
-    "romanization": "Chhiáng chhô liá chông ten-é.",
-    "english": "Please sit on this stool."
+    "hakka": "你毋使愁，慢慢來。",
+    "romanization": "Ngì m̀-sṳ́ sèu, man-man lòi.",
+    "english": "You don't need to worry; take it slowly."
   },
-  "note": "The suffix 仔 (é) is a hallmark of Sixian Hakka, attached to many everyday objects much like Mandarin 子. You can hear it in words you already know, such as 筷仔 and 鞋仔."
+  "note": "毋使愁 (m̀-sṳ́ sèu, \"no need to worry\") is a warm way to reassure someone. It follows the same pattern as 毋使驚 (\"don't be afraid\"), which you already know."
 }
