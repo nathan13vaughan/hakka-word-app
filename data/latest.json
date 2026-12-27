@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T00:51:05.680Z",
-  "hanzi": "尞",
-  "romanization": "liau",
-  "pronunciation": "lee-ow (one smooth syllable, said high and level)",
-  "pos": "verb",
-  "meaning": "to relax, rest, hang out, or have fun in one's free time",
-  "mandarin": "玩／休息 (wán / xiūxí)",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T00:18:57.123Z",
+  "hanzi": "褲",
+  "romanization": "fu",
+  "pronunciation": "\"foo\", said high and level",
+  "pos": "noun",
+  "meaning": "trousers, pants",
+  "mandarin": "褲子 (kùzi)",
   "example": {
-    "hakka": "有閒來𠊎屋下尞。",
-    "romanization": "Yû hàn lòi ngài vuk-khâ liau.",
-    "english": "Come hang out at my house when you're free."
+    "hakka": "這條褲忒長。",
+    "romanization": "Liá thiàu fu thet chhòng.",
+    "english": "These pants are too long."
   },
-  "note": "尞 covers both resting and going out for fun. Hosts often say 正來尞 (chang lòi liau), \"come visit again,\" when seeing guests off."
+  "note": "Pants are counted with 條 (thiàu), the measure word for long, narrow things. Hakka can use 褲 on its own, where Mandarin usually says 褲子."
 }
