@@ -2287,5 +2287,21 @@
       "english": "These pants are too long."
     },
     "note": "Pants are counted with 條 (thiàu), the measure word for long, narrow things. Hakka can use 褲 on its own, where Mandarin usually says 褲子."
+  },
+  {
+    "date": "2026-12-28",
+    "generatedAt": "2026-12-28T00:31:20.561Z",
+    "hanzi": "頭路",
+    "romanization": "thèu-lu",
+    "pronunciation": "TEH-oo loo (say \"teh-oo\" as one quick, low syllable with a puff of air on the t, then a high, level \"loo\")",
+    "pos": "noun",
+    "meaning": "job; line of work; employment",
+    "mandarin": "工作 (gōngzuò)",
+    "example": {
+      "hakka": "你這下做麼个頭路？",
+      "romanization": "Ngì liá-ha cho má-ke thèu-lu?",
+      "english": "What kind of work do you do now?"
+    },
+    "note": "Literally \"head road\", 頭路 refers to the job that gives you your livelihood. You can say 尋頭路 (chhìm thèu-lu) for \"to look for a job\"."
   }
 ]
