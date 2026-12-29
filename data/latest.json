@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T00:31:20.561Z",
-  "hanzi": "頭路",
-  "romanization": "thèu-lu",
-  "pronunciation": "TEH-oo loo (say \"teh-oo\" as one quick, low syllable with a puff of air on the t, then a high, level \"loo\")",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T03:27:17.153Z",
+  "hanzi": "老妹",
+  "romanization": "ló-moi",
+  "pronunciation": "loh-moy (\"loh\" falls from mid to low; \"moy\" rhymes with \"boy\" and stays high and level)",
   "pos": "noun",
-  "meaning": "job; line of work; employment",
-  "mandarin": "工作 (gōngzuò)",
+  "meaning": "younger sister",
+  "mandarin": "妹妹 (mèimei)",
   "example": {
-    "hakka": "你這下做麼个頭路？",
-    "romanization": "Ngì liá-ha cho má-ke thèu-lu?",
-    "english": "What kind of work do you do now?"
+    "hakka": "𠊎老妹今年五歲。",
+    "romanization": "Ngài ló-moi kîm-ngièn ńg se.",
+    "english": "My younger sister is five years old this year."
   },
-  "note": "Literally \"head road\", 頭路 refers to the job that gives you your livelihood. You can say 尋頭路 (chhìm thèu-lu) for \"to look for a job\"."
+  "note": "The 老 here is a family-term prefix and does not mean \"old\". The same pattern gives 老弟 (ló-thâi), \"younger brother\"."
 }
