@@ -2319,5 +2319,21 @@
       "english": "My younger sister is five years old this year."
     },
     "note": "The 老 here is a family-term prefix and does not mean \"old\". The same pattern gives 老弟 (ló-thâi), \"younger brother\"."
+  },
+  {
+    "date": "2026-12-30",
+    "generatedAt": "2026-12-30T01:45:17.000Z",
+    "hanzi": "貴",
+    "romanization": "kui",
+    "pronunciation": "gwee (high, level tone; the 'k' is unaspirated, so it sounds close to 'g')",
+    "pos": "adjective",
+    "meaning": "expensive, costly",
+    "mandarin": "貴 (guì)",
+    "example": {
+      "hakka": "這隻西瓜當貴。",
+      "romanization": "Liá chak sî-kôa tông kui.",
+      "english": "This watermelon is very expensive."
+    },
+    "note": "When bargaining at a market, you can say 忒貴咧 (thet kui lê), \"That's too expensive!\" The word 當 (tông) before an adjective is a very typical Sixian way to say \"very\"."
   }
 ]
