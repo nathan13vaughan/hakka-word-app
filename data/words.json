@@ -2335,5 +2335,21 @@
       "english": "This watermelon is very expensive."
     },
     "note": "When bargaining at a market, you can say 忒貴咧 (thet kui lê), \"That's too expensive!\" The word 當 (tông) before an adjective is a very typical Sixian way to say \"very\"."
+  },
+  {
+    "date": "2026-12-31",
+    "generatedAt": "2026-12-31T01:29:00.151Z",
+    "hanzi": "睡目",
+    "romanization": "soi-muk",
+    "pronunciation": "soy-mook (\"soy\" high and level; \"mook\" short and low, stopping before releasing the k)",
+    "pos": "verb",
+    "meaning": "to sleep; to go to sleep",
+    "mandarin": "睡覺 (shuìjiào)",
+    "example": {
+      "hakka": "𠊎暗晡十點睡目。",
+      "romanization": "Ngài am-pû sṳ̍p tiám soi-muk.",
+      "english": "I go to sleep at ten o'clock at night."
+    },
+    "note": "目 means \"eye\", the same character you know from 目珠. Where Mandarin says 睡覺, Hakka speakers say 睡目."
   }
 ]
