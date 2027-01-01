@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T01:29:00.151Z",
-  "hanzi": "睡目",
-  "romanization": "soi-muk",
-  "pronunciation": "soy-mook (\"soy\" high and level; \"mook\" short and low, stopping before releasing the k)",
-  "pos": "verb",
-  "meaning": "to sleep; to go to sleep",
-  "mandarin": "睡覺 (shuìjiào)",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T01:46:38.825Z",
+  "hanzi": "屋",
+  "romanization": "vuk",
+  "pronunciation": "vook (short and clipped, with a low tone; don't fully release the final 'k')",
+  "pos": "noun",
+  "meaning": "house; building",
+  "mandarin": "房子 (fángzi)",
   "example": {
-    "hakka": "𠊎暗晡十點睡目。",
-    "romanization": "Ngài am-pû sṳ̍p tiám soi-muk.",
-    "english": "I go to sleep at ten o'clock at night."
+    "hakka": "這間屋當靚。",
+    "romanization": "Lià kiên vuk tông chiâng.",
+    "english": "This house is very beautiful."
   },
-  "note": "目 means \"eye\", the same character you know from 目珠. Where Mandarin says 睡覺, Hakka speakers say 睡目."
+  "note": "Add 下 to get 屋下 (vuk-khâ), the everyday word for 'home', as in 轉屋下 (chón vuk-khâ), 'go home'."
 }

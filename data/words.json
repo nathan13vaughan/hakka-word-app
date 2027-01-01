@@ -2351,5 +2351,21 @@
       "english": "I go to sleep at ten o'clock at night."
     },
     "note": "目 means \"eye\", the same character you know from 目珠. Where Mandarin says 睡覺, Hakka speakers say 睡目."
+  },
+  {
+    "date": "2027-01-01",
+    "generatedAt": "2027-01-01T01:46:38.825Z",
+    "hanzi": "屋",
+    "romanization": "vuk",
+    "pronunciation": "vook (short and clipped, with a low tone; don't fully release the final 'k')",
+    "pos": "noun",
+    "meaning": "house; building",
+    "mandarin": "房子 (fángzi)",
+    "example": {
+      "hakka": "這間屋當靚。",
+      "romanization": "Lià kiên vuk tông chiâng.",
+      "english": "This house is very beautiful."
+    },
+    "note": "Add 下 to get 屋下 (vuk-khâ), the everyday word for 'home', as in 轉屋下 (chón vuk-khâ), 'go home'."
   }
 ]
