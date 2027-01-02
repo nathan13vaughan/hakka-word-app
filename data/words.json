@@ -2367,5 +2367,21 @@
       "english": "This house is very beautiful."
     },
     "note": "Add 下 to get 屋下 (vuk-khâ), the everyday word for 'home', as in 轉屋下 (chón vuk-khâ), 'go home'."
+  },
+  {
+    "date": "2027-01-02",
+    "generatedAt": "2027-01-02T01:48:17.374Z",
+    "hanzi": "菜瓜",
+    "romanization": "chhoi-kôa",
+    "pronunciation": "tsoy (high and level) + gwa (rising); the 'g' is a crisp, unaspirated 'k'",
+    "pos": "noun",
+    "meaning": "loofah gourd, luffa (eaten as a vegetable when young)",
+    "mandarin": "絲瓜 (sīguā)",
+    "example": {
+      "hakka": "阿婆種个菜瓜當甜。",
+      "romanization": "Â-phò chung ke chhoi-kôa tông thiâm.",
+      "english": "The loofah that Grandma grows is very sweet."
+    },
+    "note": "Don't let the characters mislead you: 菜瓜 means loofah, not just any vegetable gourd. Older loofahs left to dry on the vine become fibrous and were traditionally used as dish scrubbers."
   }
 ]
